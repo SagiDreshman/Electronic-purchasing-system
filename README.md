@@ -12,9 +12,3 @@ It implements a modular e-commerce purchasing system that manages products, user
 - Purchase and transaction handling  
 - File-based data storage (text and binary)  
 - Modular design using OOP principles  
-
-## Run Instructions
-Compile and run:
-```bash
-javac src/*.java  
-java -cp src Main
